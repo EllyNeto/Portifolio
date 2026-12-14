@@ -60,6 +60,32 @@ if (navToggle && navLinks) {
   });
 }
 
+// Education / Certificates Tabs
+const eduTabs = document.querySelectorAll('.edu-tab');
+const eduPanels = document.querySelectorAll('.edu-tab-panel');
+if (eduTabs.length && eduPanels.length) {
+  eduTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const targetId = `panel-${tab.dataset.tab}`;
+
+      eduTabs.forEach(t => {
+        const isSelected = t === tab;
+        t.classList.toggle('active', isSelected);
+        t.setAttribute('aria-selected', String(isSelected));
+      });
+
+      eduPanels.forEach(panel => {
+        const isTarget = panel.id === targetId;
+        panel.hidden = !isTarget;
+        panel.classList.toggle('active', isTarget);
+        if (isTarget) {
+          panel.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+        }
+      });
+    });
+  });
+}
+
 // Scroll reveal
 const reveals = document.querySelectorAll('.reveal');
 const observer = new IntersectionObserver((entries) => {

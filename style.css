@@ -550,7 +550,65 @@
 
     /* ── EDUCATION ── */
     #education { background: var(--cream); }
+    .edu-tabs {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: -1rem;
+      margin-bottom: 2.2rem;
+    }
+    .edu-tab {
+      font-family: inherit;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--stone-500);
+      background: white;
+      border: 1px solid var(--stone-100);
+      border-radius: 20px;
+      padding: 0.45rem 1.2rem;
+      cursor: pointer;
+      transition: color 0.25s, border-color 0.25s, background 0.25s;
+    }
+    .edu-tab:hover {
+      color: var(--rose-deep);
+      border-color: var(--rose-soft);
+    }
+    .edu-tab.active {
+      background: var(--rose-light);
+      border-color: var(--rose-soft);
+      color: var(--rose-deep);
+    }
+    .edu-tab-panel[hidden] {
+      display: none;
+    }
+    .edu-tab-panel.active {
+      animation: fadeUp 0.35s ease both;
+    }
     .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .cert-grid .edu-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .cert-grid .edu-note {
+      flex: 1;
+    }
+    .cert-actions {
+      margin-top: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .cert-actions .tech-badge {
+      text-decoration: none;
+      transition: color 0.25s, border-color 0.25s, background 0.25s;
+    }
+    .cert-actions .tech-badge:hover {
+      color: var(--rose-deep);
+      border-color: var(--rose-soft);
+      background: var(--rose-light);
+    }
     .edu-card {
       border: 1px solid var(--stone-100);
       border-radius: 4px; padding: 2rem 2.2rem;
@@ -559,15 +617,6 @@
     .edu-card.featured {
       border-color: var(--rose-soft);
       background: linear-gradient(135deg, white 60%, var(--rose-light) 100%);
-    }
-    .edu-card.featured::before {
-      content: '';
-      position: absolute;
-      top: 1.15rem;
-      right: 1.25rem;
-      width: 18px;
-      height: 18px;
-      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M12 2.8l2.7 5.46 6.03.88-4.37 4.26 1.03 6.01L12 16.6 6.61 19.41l1.03-6.01L3.27 9.14l6.03-.88L12 2.8Z' fill='%23e89999'/%3E%3C/svg%3E") center/contain no-repeat;
     }
     .edu-school {
       font-family: 'Cormorant Garamond', serif;
@@ -845,7 +894,8 @@
         margin-left: auto;
         margin-right: auto;
       }
-      .about-details {
+      .about-details,
+      .edu-tabs {
         justify-content: center;
       }
       .about-detail,

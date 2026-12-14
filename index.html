@@ -230,6 +230,25 @@
       <div class="divider"></div>
     </div>
     <div class="projects-grid">
+      <div class="project-card reveal" style="transition-delay:0.1s">
+        <span class="project-period" data-pt="2026" data-en="2026">2026</span>
+        <h3 class="project-title">Welwitschia Lunar</h3>
+        <div class="project-org" data-pt="NASA Space Apps Challenge 2026 | Project Manager &amp; Desenvolvedora (Equipa Mochileiros da Galáxia)" data-en="NASA Space Apps Challenge 2026 | Project Manager &amp; Developer (Team Mochileiros da Galáxia)">NASA Space Apps Challenge 2026 | Project Manager &amp; Desenvolvedora (Equipa Mochileiros da Galáxia)</div>
+        <ul class="project-desc">
+          <li data-pt="Simulador espacial interactivo 3D e WebVR offline concebido para ensinar astronomia e exploração lunar a crianças e jovens (7–12 anos) com base em dados oficiais da NASA." data-en="Offline interactive 3D and WebVR space simulator designed to teach astronomy and lunar exploration to children and youth (ages 7–12) based on official NASA data.">Simulador espacial interactivo 3D e WebVR offline concebido para ensinar astronomia e exploração lunar a crianças e jovens (7–12 anos) com base em dados oficiais da NASA.</li>
+          <li data-pt="Inclui gestão de recursos da base lunar, terreno procedural com texturas PBR, física e missões de resgate com rover estilo NASA." data-en="Includes lunar base resource management, procedural terrain with PBR textures, physics, and rescue missions with a NASA-style rover.">Inclui gestão de recursos da base lunar, terreno procedural com texturas PBR, física e missões de resgate com rover estilo NASA.</li>
+          <li data-pt="Integra radar HUD e a &quot;Welly&quot;, uma assistente virtual inteligente com síntese de voz em português." data-en="Features a HUD radar and &quot;Welly&quot;, an intelligent virtual assistant with Portuguese voice synthesis.">Integra radar HUD e a "Welly", uma assistente virtual inteligente com síntese de voz em português.</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-badge">React 19</span>
+          <span class="tech-badge">TypeScript</span>
+          <span class="tech-badge">Three.js</span>
+          <span class="tech-badge">WebVR</span>
+          <span class="tech-badge">NASA APIs</span>
+          <span class="tech-badge">Web Speech API</span>
+          <a href="https://welwitschia-lunar-src.vercel.app/" target="_blank" rel="noopener noreferrer" class="tech-badge" data-pt="Ver Projeto" data-en="View Project">Ver Projeto</a>
+        </div>
+      </div>
       <div class="project-card reveal" style="transition-delay:0.25s">
         <span class="project-period" data-pt="Ago 2026 — Presente" data-en="Aug 2026 — Present">Ago 2026 — Presente</span>
         <h3 class="project-title">Salo</h3>
@@ -305,33 +324,76 @@
       <h2 class="section-title" data-pt-html="O meu &lt;em&gt;percurso&lt;/em&gt;" data-en-html="My &lt;em&gt;journey&lt;/em&gt;">O meu <em>percurso</em></h2>
       <div class="divider"></div>
     </div>
-    <div class="edu-grid">
-      <div class="edu-card featured reveal" style="transition-delay:0.1s">
-        <h3 class="edu-school">42 Luanda</h3>
-        <div class="edu-degree" data-pt="Engenharia de Software" data-en="Software Engineering">Engenharia de Software</div>
-        <div class="edu-period" data-pt="Maio 2024 — Maio 2026" data-en="May 2024 — May 2026">Maio 2024 — Maio 2026</div>
-        <div class="edu-note" data-pt="Formação prática e intensiva em desenvolvimento de software, algoritmos, sistemas Unix/Linux, trabalho colaborativo e resolução de problemas complexos." data-en="Intensive, hands-on training in software development, algorithms, Unix/Linux systems, collaborative work, and complex problem-solving.">
-          Formação prática e intensiva em desenvolvimento de software, algoritmos, sistemas Unix/Linux, trabalho colaborativo e resolução de problemas complexos.
+    <div class="edu-tabs reveal" role="tablist" aria-label="Formação e Certificados">
+      <button class="edu-tab active" type="button" role="tab" id="tab-education" aria-selected="true" aria-controls="panel-education" data-tab="education" data-pt="Formação" data-en="Education">Formação</button>
+      <button class="edu-tab" type="button" role="tab" id="tab-certificates" aria-selected="false" aria-controls="panel-certificates" data-tab="certificates" data-pt="Certificados" data-en="Certificates">Certificados</button>
+    </div>
+    <div class="edu-tab-panel active" id="panel-education" role="tabpanel" aria-labelledby="tab-education">
+      <div class="edu-grid">
+        <div class="edu-card reveal" style="transition-delay:0.1s">
+          <h3 class="edu-school">Universidade Católica de Angola</h3>
+          <div class="edu-degree" data-pt="Engenharia de Telecomunicações" data-en="Telecommunications Engineering">Engenharia de Telecomunicações</div>
+          <div class="edu-period" data-pt="Out 2026 — Presente" data-en="Oct 2026 — Present">Out 2026 — Presente</div>
+          <div class="edu-note" data-pt="1º ano da licenciatura em Engenharia de Telecomunicações, iniciado a 15 de Outubro de 2026." data-en="First year of the Telecommunications Engineering degree, started on 15 October 2026.">
+            1º ano da licenciatura em Engenharia de Telecomunicações, iniciado a 15 de Outubro de 2026.
+          </div>
+        </div>
+        <div class="edu-card featured reveal" style="transition-delay:0.2s">
+          <h3 class="edu-school">42 Luanda</h3>
+          <div class="edu-degree" data-pt="Engenharia de Software" data-en="Software Engineering">Engenharia de Software</div>
+          <div class="edu-period" data-pt="Maio 2024 — Maio 2026" data-en="May 2024 — May 2026">Maio 2024 — Maio 2026</div>
+          <div class="edu-note" data-pt="Formação prática e intensiva em desenvolvimento de software, algoritmos, sistemas Unix/Linux, trabalho colaborativo e resolução de problemas complexos." data-en="Intensive, hands-on training in software development, algorithms, Unix/Linux systems, collaborative work, and complex problem-solving.">
+            Formação prática e intensiva em desenvolvimento de software, algoritmos, sistemas Unix/Linux, trabalho colaborativo e resolução de problemas complexos.
+          </div>
+        </div>
+        <div class="edu-card reveal" style="transition-delay:0.3s">
+          <h3 class="edu-school">Complexo Escolar Girassol</h3>
+          <div class="edu-degree" data-pt="Ensino Médio Técnico em Informática" data-en="Technical Secondary Education in Computer Science">Ensino Médio Técnico em Informática</div>
+          <div class="edu-period" data-pt="Set 2021 — Jul 2025" data-en="Sep 2021 — Jul 2025">Set 2021 — Jul 2025</div>
+          <div class="edu-note" data-pt="Formação técnica concluída em redes, manutenção de computadores e lógica de programação." data-en="Completed technical training in networking, computer maintenance, and programming logic.">
+            Formação técnica concluída em redes, manutenção de computadores e lógica de programação.
+          </div>
+          <div class="edu-score">
+            <div class="edu-score-bar"><div class="edu-score-fill"></div></div>
+            <span class="edu-score-label" data-pt="15 valores" data-en="15 out of 20">15 valores</span>
+          </div>
         </div>
       </div>
-      <div class="edu-card reveal" style="transition-delay:0.2s">
-        <h3 class="edu-school">Complexo Escolar Girassol</h3>
-        <div class="edu-degree" data-pt="Ensino Médio Técnico em Informática" data-en="Technical Secondary Education in Computer Science">Ensino Médio Técnico em Informática</div>
-        <div class="edu-period" data-pt="Set 2021 — Jul 2025" data-en="Sep 2021 — Jul 2025">Set 2021 — Jul 2025</div>
-        <div class="edu-note" data-pt="Formação técnica concluída em redes, manutenção de computadores e lógica de programação." data-en="Completed technical training in networking, computer maintenance, and programming logic.">
-          Formação técnica concluída em redes, manutenção de computadores e lógica de programação.
+    </div>
+    <div class="edu-tab-panel" id="panel-certificates" role="tabpanel" aria-labelledby="tab-certificates" hidden>
+      <div class="edu-grid cert-grid">
+        <div class="edu-card reveal" style="transition-delay:0.1s">
+          <h3 class="edu-school" data-pt="Curso de Fundamentos de Gestão de Projectos" data-en="Project Management Fundamentals Course">Curso de Fundamentos de Gestão de Projectos</h3>
+          <div class="edu-degree" data-pt="PMI Angola Chapter · Academia PMI Angola" data-en="PMI Angola Chapter · PMI Angola Academy">PMI Angola Chapter · Academia PMI Angola</div>
+          <div class="edu-period" data-pt="Nov 2026 · 26 horas" data-en="Nov 2026 · 26 hours">Nov 2026 · 26 horas</div>
+          <div class="edu-note" data-pt="Certificado de formação concluído a 28 de Novembro de 2026 (edição 06/2026) em fundamentos e boas práticas de gestão de projectos." data-en="Training certificate completed on 28 November 2026 (06/2026 edition) in project management fundamentals and best practices.">
+            Certificado de formação concluído a 28 de Novembro de 2026 (edição 06/2026) em fundamentos e boas práticas de gestão de projectos.
+          </div>
+          <div class="cert-actions">
+            <a href="./certificado/PMI_Angola_Fund_GP_06_2026_EliandraNeto_SECURED.pdf" target="_blank" rel="noopener noreferrer" class="tech-badge" data-pt="Ver Certificado" data-en="View Certificate">Ver Certificado</a>
+          </div>
         </div>
-        <div class="edu-score">
-          <div class="edu-score-bar"><div class="edu-score-fill"></div></div>
-          <span class="edu-score-label" data-pt="15 valores" data-en="15 out of 20">15 valores</span>
+        <div class="edu-card reveal" style="transition-delay:0.2s">
+          <h3 class="edu-school" data-pt="Workshop de Gestão de Projectos" data-en="Project Management Workshop">Workshop de Gestão de Projectos</h3>
+          <div class="edu-degree" data-pt="PMI Angola Chapter" data-en="PMI Angola Chapter">PMI Angola Chapter</div>
+          <div class="edu-period" data-pt="Jul 2026 · 6 horas" data-en="Jul 2026 · 6 hours">Jul 2026 · 6 horas</div>
+          <div class="edu-note" data-pt="Certificado de participação (17 de Julho de 2026) em boas práticas de gestão de projectos, planeamento, organização e liderança." data-en="Certificate of participation (17 July 2026) in project management best practices, planning, organization, and leadership.">
+            Certificado de participação (17 de Julho de 2026) em boas práticas de gestão de projectos, planeamento, organização e liderança.
+          </div>
+          <div class="cert-actions">
+            <a href="./certificado/14%20-%20Eli%CC%81andra%20Neto.pdf" target="_blank" rel="noopener noreferrer" class="tech-badge" data-pt="Ver Certificado" data-en="View Certificate">Ver Certificado</a>
+          </div>
         </div>
-      </div>
-      <div class="edu-card reveal" style="transition-delay:0.3s">
-        <h3 class="edu-school">Universidade Católica de Angola</h3>
-        <div class="edu-degree" data-pt="Engenharia de Telecomunicações" data-en="Telecommunications Engineering">Engenharia de Telecomunicações</div>
-        <div class="edu-period" data-pt="Out 2026 — Presente" data-en="Oct 2026 — Present">Out 2026 — Presente</div>
-        <div class="edu-note" data-pt="1º ano da licenciatura em Engenharia de Telecomunicações, iniciado a 15 de Outubro de 2026." data-en="First year of the Telecommunications Engineering degree, started on 15 October 2026.">
-          1º ano da licenciatura em Engenharia de Telecomunicações, iniciado a 15 de Outubro de 2026.
+        <div class="edu-card reveal" style="transition-delay:0.3s">
+          <h3 class="edu-school" data-pt="LISPA JumpStart 2026 — 3ª Edição" data-en="LISPA JumpStart 2026 — 3rd Edition">LISPA JumpStart 2026 — 3ª Edição</h3>
+          <div class="edu-degree" data-pt="LISPA · Laboratório de Inovação do Sistema de Pagamentos de Angola" data-en="LISPA · Angola Payment System Innovation Lab">LISPA · Laboratório de Inovação do Sistema de Pagamentos de Angola</div>
+          <div class="edu-period" data-pt="2026 · Projecto Nzila" data-en="2026 · Project Nzila">2026 · Projecto Nzila</div>
+          <div class="edu-note" data-pt="Certificado de conclusão da 3ª Edição do programa LISPA JumpStart 2026 com o projecto Nzila." data-en="Certificate of completion of the 3rd Edition of the LISPA JumpStart 2026 program with the Nzila project.">
+            Certificado de conclusão da 3ª Edição do programa LISPA JumpStart 2026 com o projecto Nzila.
+          </div>
+          <div class="cert-actions">
+            <a href="./certificado/Nzila_Eliandra%20Neto.pdf" target="_blank" rel="noopener noreferrer" class="tech-badge" data-pt="Ver Certificado" data-en="View Certificate">Ver Certificado</a>
+          </div>
         </div>
       </div>
     </div>
